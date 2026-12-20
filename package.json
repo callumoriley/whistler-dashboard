@@ -1,0 +1,17 @@
+{
+  "name": "whistler-dashboard",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Unofficial Whistler Blackcomb conditions dashboard: snow, weather, lifts, terrain, webcams, avalanche and road status.",
+  "scripts": {
+    "scrape": "node scraper/scrape.js",
+    "serve": "python3 -m http.server 8000 --directory site",
+    "dev": "npm run scrape && npm run serve"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "playwright": "1.63.0"
+  }
+}

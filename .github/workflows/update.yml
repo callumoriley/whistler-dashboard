@@ -1,0 +1,85 @@
+name: Update conditions
+
+on:
+  schedule:
+    # Every 15 minutes (GitHub may delay scheduled runs at busy times).
+    - cron: '*/15 * * * *'
+  workflow_dispatch:
+  push:
+    branches: [main, 'claude/**']
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: update-conditions-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  scrape:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - run: npm ci
+
+      - name: Install Chromium
+        run: npx playwright install --with-deps chromium
+
+      - name: Find the published site (for stale-data fallback)
+        id: pages
+        if: github.ref == 'refs/heads/main'
+        continue-on-error: true
+        uses: actions/configure-pages@v5
+
+      - name: Scrape Whistler Blackcomb
+        env:
+          PREVIOUS_URL: ${{ steps.pages.outputs.base_url && format('{0}/data/conditions.json', steps.pages.outputs.base_url) || '' }}
+        run: npm run scrape
+
+      - name: Summary
+        run: |
+          node -e '
+            const d = require("./site/data/conditions.json");
+            const t = d.terrain || {}, w = d.weather || {};
+            const trails = (t.areas || []).flatMap(a => a.trails);
+            const lines = [
+              `### Whistler Blackcomb – ${d.generatedAt}`,
+              `- Lifts open: ${(t.lifts || []).filter(l => l.status === "Open").length}/${(t.lifts || []).length}${t.stale ? " (stale)" : ""}`,
+              `- Runs open: ${trails.filter(x => x.open).length}/${trails.length}`,
+              `- New snow 24h: ${w.snow?.last24h?.cm ?? "?"} cm · base ${w.snow?.base?.cm ?? "?"} cm${w.stale ? " (stale)" : ""}`,
+            ];
+            require("fs").appendFileSync(process.env.GITHUB_STEP_SUMMARY, lines.join("\n") + "\n");
+          '
+
+      - name: Upload site for Pages
+        if: github.ref == 'refs/heads/main'
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+
+      - name: Upload scraped data (branch preview)
+        if: github.ref != 'refs/heads/main'
+        uses: actions/upload-artifact@v4
+        with:
+          name: conditions
+          path: site/data/conditions.json
+
+  deploy:
+    if: github.ref == 'refs/heads/main'
+    needs: scrape
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4
