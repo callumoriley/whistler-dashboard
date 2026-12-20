@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Whistler Blackcomb Conditions</title>
+  <meta name="description" content="Unofficial at-a-glance dashboard of Whistler Blackcomb snow, weather, lifts, terrain, webcams, avalanche and road conditions.">
+  <meta name="theme-color" content="#0e1621">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><path d='M2 28 12 10l5 8 4-6 9 16z' fill='%2384b9f3'/><path d='m12 10 3 5-3-1-2 2z' fill='white'/></svg>">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar__inner">
+      <div class="brand">
+        <svg class="brand__mark" viewBox="0 0 32 32" aria-hidden="true"><path d="M2 28 12 10l5 8 4-6 9 16z" fill="currentColor"/><path d="m12 10 3 5-3-1-2 2z" fill="var(--surface-0)"/></svg>
+        <div>
+          <h1>Whistler Blackcomb <span class="brand__light">Conditions</span></h1>
+          <p class="brand__sub">Unofficial dashboard · <span id="updated">Loading…</span></p>
+        </div>
+      </div>
+      <nav class="jump" aria-label="Sections">
+        <a href="#snow">Snow</a><a href="#cams">Cams</a><a href="#weather">Weather</a><a href="#lifts">Lifts</a><a href="#terrain">Terrain</a><a href="#avalanche">Avalanche</a><a href="#roads">Roads</a>
+      </nav>
+      <div class="controls">
+        <div class="seg" role="group" aria-label="Units">
+          <button type="button" data-units="metric" aria-pressed="true">Metric</button>
+          <button type="button" data-units="imperial" aria-pressed="false">Imperial</button>
+        </div>
+        <button type="button" class="btn" id="refresh" title="Refresh all data">↻ Refresh</button>
+        <button type="button" class="btn btn--icon" id="theme" title="Toggle light/dark" aria-label="Toggle light or dark theme"><svg viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="6.5" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M8 1.5a6.5 6.5 0 0 1 0 13z" fill="currentColor"/></svg></button>
+      </div>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <div id="banner" class="banner" hidden></div>
+    <div id="notices"></div>
+
+    <!-- Headline numbers -->
+    <section id="snow" class="kpis" aria-label="Snow report and headline numbers"></section>
+
+    <!-- Webcams -->
+    <section id="cams" class="card">
+      <div class="card__head">
+        <h2>Mountain cams</h2>
+        <span class="muted small">Snapshots refresh every 2 min · click for live video</span>
+      </div>
+      <div id="cam-grid" class="cams"></div>
+    </section>
+
+    <!-- Weather -->
+    <section id="weather" class="card">
+      <div class="card__head">
+        <h2>Weather</h2>
+        <span id="weather-meta" class="muted small"></span>
+      </div>
+      <div id="stations" class="stations"></div>
+      <div id="synopsis" class="synopsis"></div>
+      <h3 class="subhead">Alpine forecast <span id="alpine-meta" class="muted small"></span></h3>
+      <div id="alpine-forecast" class="forecast"></div>
+      <div class="grid2">
+        <div>
+          <h3 class="subhead">Village – next 24 hours <span id="village-meta" class="muted small"></span></h3>
+          <div id="hourly" class="chart"></div>
+        </div>
+        <div>
+          <h3 class="subhead">Village – daily</h3>
+          <div id="village-daily" class="vdaily"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Lifts -->
+    <section id="lifts" class="card">
+      <div class="card__head">
+        <h2>Lifts &amp; wait times</h2>
+        <span id="lifts-meta" class="muted small"></span>
+      </div>
+      <div id="lift-legend" class="legend"></div>
+      <div id="lift-cols" class="grid2"></div>
+    </section>
+
+    <!-- Terrain -->
+    <section id="terrain" class="card">
+      <div class="card__head">
+        <h2>Terrain &amp; grooming</h2>
+        <span id="terrain-meta" class="muted small"></span>
+      </div>
+      <div id="terrain-summary" class="grid2"></div>
+      <h3 class="subhead">All runs</h3>
+      <div class="filters" id="run-filters">
+        <input type="search" id="run-search" placeholder="Search runs…" aria-label="Search runs">
+        <select id="run-mountain" aria-label="Mountain">
+          <option value="">Both mountains</option>
+          <option>Whistler</option>
+          <option>Blackcomb</option>
+          <option value="Other">Learning areas</option>
+        </select>
+        <select id="run-area" aria-label="Area"><option value="">All areas</option></select>
+        <div class="chips" id="run-diff" role="group" aria-label="Difficulty"></div>
+        <label class="check"><input type="checkbox" id="run-open"> Open only</label>
+        <label class="check"><input type="checkbox" id="run-groomed"> Groomed only</label>
+        <span id="run-count" class="muted small"></span>
+      </div>
+      <div class="table-wrap">
+        <table class="runs">
+          <thead><tr><th scope="col">Run</th><th scope="col">Area</th><th scope="col">Status</th><th scope="col">Groomed</th></tr></thead>
+          <tbody id="run-body"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- Avalanche -->
+    <section id="avalanche" class="card">
+      <div class="card__head">
+        <h2>Avalanche forecast <span class="muted small">(backcountry, outside the ski area boundary)</span></h2>
+        <span id="av-meta" class="muted small"></span>
+      </div>
+      <div id="av-body"><p class="muted">Loading avalanche forecast…</p></div>
+    </section>
+
+    <!-- Roads -->
+    <section id="roads" class="card">
+      <div class="card__head">
+        <h2>Sea-to-Sky road events</h2>
+        <span class="muted small">DriveBC · Horseshoe Bay → Pemberton</span>
+      </div>
+      <div id="road-body"><p class="muted">Loading road events…</p></div>
+    </section>
+  </main>
+
+  <footer class="foot wrap">
+    <p>Unofficial. Not affiliated with Whistler Blackcomb or Vail Resorts. Always check the official sources before heading out.</p>
+    <p>Sources:
+      <a href="https://www.whistlerblackcomb.com/the-mountain/mountain-conditions/snow-and-weather-report.aspx">Snow &amp; weather report</a> ·
+      <a href="https://www.whistlerblackcomb.com/the-mountain/mountain-conditions/terrain-and-lift-status.aspx">Terrain &amp; lift status</a> ·
+      <a href="https://www.whistlerblackcomb.com/the-mountain/mountain-conditions/mountain-cams.aspx">Mountain cams</a> ·
+      <a href="https://avalanche.ca/">Avalanche Canada</a> ·
+      <a href="https://www.drivebc.ca/">DriveBC</a> ·
+      <a href="https://x.com/WBMtnOps">@WBMtnOps</a>
+    </p>
+    <p>Ski Patrol (on-hill emergencies): <a href="tel:+16049355555">604-935-5555</a></p>
+  </footer>
+
+  <dialog id="cam-dialog" class="dialog">
+    <div class="dialog__head">
+      <strong id="cam-dialog-title"></strong>
+      <button type="button" class="btn btn--icon" id="cam-dialog-close" aria-label="Close">✕</button>
+    </div>
+    <div class="dialog__body" id="cam-dialog-body"></div>
+  </dialog>
+
+  <div id="tooltip" class="tooltip" role="status" hidden></div>
+  <script src="app.js"></script>
+</body>
+</html>

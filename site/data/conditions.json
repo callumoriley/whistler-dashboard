@@ -1,0 +1,3793 @@
+{
+ "generatedAt": "2026-12-20T17:41:04.168Z",
+ "sources": {
+  "terrain": "https://www.whistlerblackcomb.com/the-mountain/mountain-conditions/terrain-and-lift-status.aspx",
+  "snow": "https://www.whistlerblackcomb.com/the-mountain/mountain-conditions/snow-and-weather-report.aspx"
+ },
+ "terrain": {
+  "updatedAt": "2026-12-20T17:32:30.461Z",
+  "lifts": [
+   {
+    "id": 4069,
+    "name": "Blackcomb Gondola - Lower",
+    "mountain": "Blackcomb",
+    "status": "Open",
+    "type": "gondola",
+    "waitMinutes": 0,
+    "capacity": 10,
+    "openTime": "09:00",
+    "closeTime": "15:00",
+    "sortOrder": 0
+   },
+   {
+    "id": 4070,
+    "name": "Blackcomb Gondola - Upper",
+    "mountain": "Blackcomb",
+    "status": "Open",
+    "type": "gondola",
+    "waitMinutes": null,
+    "capacity": 10,
+    "openTime": "09:00",
+    "closeTime": "15:00",
+    "sortOrder": 1
+   },
+   {
+    "id": 4073,
+    "name": "Excalibur Gondola - Lower",
+    "mountain": "Blackcomb",
+    "status": "Open",
+    "type": "gondola",
+    "waitMinutes": 14,
+    "capacity": 8,
+    "openTime": "09:00",
+    "closeTime": "17:00",
+    "sortOrder": 2
+   },
+   {
+    "id": 4074,
+    "name": "Excalibur Gondola - Upper",
+    "mountain": "Blackcomb",
+    "status": "Open",
+    "type": "gondola",
+    "waitMinutes": 8,
+    "capacity": 8,
+    "openTime": "09:00",
+    "closeTime": "14:45",
+    "sortOrder": 3
+   },
+   {
+    "id": 4068,
+    "name": "7th Heaven Express",
+    "mountain": "Blackcomb",
+    "status": "Open",
+    "type": "quad",
+    "waitMinutes": 13,
+    "capacity": 4,
+    "openTime": "10:00",
+    "closeTime": "15:00",
+    "sortOrder": 4
+   },
+   {
+    "id": 4071,
+    "name": "Catskinner Express",
+    "mountain": "Blackcomb",
+    "status": "Open",
+    "type": "quad",
+    "waitMinutes": 6,
+    "capacity": 4,
+    "openTime": "09:00",
+    "closeTime": "15:30",
+    "sortOrder": 5
+   },
+   {
+    "id": 4075,
+    "name": "Excelerator Express",
+    "mountain": "Blackcomb",
+    "status": "Open",
+    "type": "quad",
+    "waitMinutes": 3,
+    "capacity": 4,
+    "openTime": "09:00",
+    "closeTime": "15:00",
+    "sortOrder": 6
+   },
+   {
+    "id": 4076,
+    "name": "Glacier Express",
+    "mountain": "Blackcomb",
+    "status": "Open",
+    "type": "quad",
+    "waitMinutes": 3,
+    "capacity": 4,
+    "openTime": "10:00",
+    "closeTime": "15:00",
+    "sortOrder": 7
+   },
+   {
+    "id": 4078,
+    "name": "Jersey Cream Express",
+    "mountain": "Blackcomb",
+    "status": "Open",
+    "type": "six",
+    "waitMinutes": 5,
+    "capacity": 6,
+    "openTime": "09:00",
+    "closeTime": "15:30",
+    "sortOrder": 8
+   },
+   {
+    "id": 4056,
+    "name": "Creekside Gondola",
+    "mountain": "Whistler",
+    "status": "Open",
+    "type": "gondola",
+    "waitMinutes": 4,
+    "capacity": 10,
+    "openTime": "09:00",
+    "closeTime": "15:00",
+    "sortOrder": 9
+   },
+   {
+    "id": 4080,
+    "name": "PEAK 2 PEAK Gondola",
+    "mountain": "Whistler",
+    "status": "Open",
+    "type": "gondola",
+    "waitMinutes": null,
+    "capacity": 28,
+    "openTime": "09:30",
+    "closeTime": "15:30",
+    "sortOrder": 10
+   },
+   {
+    "id": 4066,
+    "name": "Whistler Village Gondola  - Lower",
+    "mountain": "Whistler",
+    "status": "Open",
+    "type": "gondola",
+    "waitMinutes": 40,
+    "capacity": 8,
+    "openTime": "09:00",
+    "closeTime": "15:00",
+    "sortOrder": 11
+   },
+   {
+    "id": 4067,
+    "name": "Whistler Village Gondola - Upper",
+    "mountain": "Whistler",
+    "status": "Open",
+    "type": "gondola",
+    "waitMinutes": 4,
+    "capacity": 8,
+    "openTime": "09:00",
+    "closeTime": "15:00",
+    "sortOrder": 12
+   },
+   {
+    "id": 4055,
+    "name": "Big Red Express",
+    "mountain": "Whistler",
+    "status": "Open",
+    "type": "six",
+    "waitMinutes": 10,
+    "capacity": 6,
+    "openTime": "09:00",
+    "closeTime": "15:30",
+    "sortOrder": 13
+   },
+   {
+    "id": 4057,
+    "name": "Emerald 6 Express",
+    "mountain": "Whistler",
+    "status": "Open",
+    "type": "six",
+    "waitMinutes": 5,
+    "capacity": 6,
+    "openTime": "09:00",
+    "closeTime": "15:30",
+    "sortOrder": 14
+   },
+   {
+    "id": 4061,
+    "name": "Harmony 6 Express",
+    "mountain": "Whistler",
+    "status": "Open",
+    "type": "six",
+    "waitMinutes": null,
+    "capacity": 6,
+    "openTime": "10:00",
+    "closeTime": "15:00",
+    "sortOrder": 15
+   },
+   {
+    "id": 4063,
+    "name": "Peak Express",
+    "mountain": "Whistler",
+    "status": "Scheduled",
+    "type": "quad",
+    "waitMinutes": 6,
+    "capacity": 4,
+    "openTime": "10:00",
+    "closeTime": "15:00",
+    "sortOrder": 16
+   },
+   {
+    "id": 4064,
+    "name": "Symphony Express",
+    "mountain": "Whistler",
+    "status": "Scheduled",
+    "type": "quad",
+    "waitMinutes": 40,
+    "capacity": 4,
+    "openTime": "10:30",
+    "closeTime": "14:30",
+    "sortOrder": 17
+   },
+   {
+    "id": 4059,
+    "name": "Franz's Chair",
+    "mountain": "Whistler",
+    "status": "Open",
+    "type": "triple",
+    "waitMinutes": 0,
+    "capacity": 3,
+    "openTime": "09:00",
+    "closeTime": "15:15",
+    "sortOrder": 18
+   },
+   {
+    "id": 12163,
+    "name": "Super Carpet - Whistler - Olympic Zone",
+    "mountain": "Other",
+    "status": "Open",
+    "type": "conveyor",
+    "waitMinutes": null,
+    "capacity": null,
+    "openTime": "09:30",
+    "closeTime": "15:30",
+    "sortOrder": 19
+   }
+  ],
+  "areas": [
+   {
+    "id": 297,
+    "name": "Excalibur / Blackcomb Gondola - Lower",
+    "mountain": "Blackcomb",
+    "trails": [
+     {
+      "id": 4184,
+      "name": "Greenline Lower",
+      "difficulty": "green",
+      "open": false,
+      "groomed": false,
+      "trailWork": false,
+      "info": null,
+      "length": null
+     },
+     {
+      "id": 5759,
+      "name": "Lot 8 Access",
+      "difficulty": "green",
+      "open": false,
+      "groomed": false,
+      "trailWork": false,
+      "info": null,
+      "length": null
+     },
+     {
+      "id": 6949,
+      "name": "Mainline Lower",
+      "difficulty": "green",
+      "open": false,
+      "groomed": false,
+      "trailWork": false,
+      "info": null,
+      "length": null
+     },
+     {
+      "id": 4189,
+      "name": "Merlin",
+      "difficulty": "green",
+      "open": false,
+      "groomed": false,
+      "trailWork": false,
+      "info": null,
+      "length": null
+     },
+     {
+      "id": 4190,
+      "name": "Village Run",
+      "difficulty": "green",
+      "open": false,
+      "groomed": false,
+      "trailWork": false,
+      "info": null,
+      "length": null
+     },
+     {
+      "id": 5760,
+      "name": "Yellow Brick Road",
+      "difficulty": "green",
+      "open": false,
+      "groomed": false,
+      "trailWork": false,
+      "info": null,
+      "length": null
+     },
+     {
+      "id": 4183,
+      "name": "Cruiser Grub",
+      "difficulty": "blue",
+      "open": false,
+      "groomed": false,
+      "trailWork": false,
+      "info": null,
+      "length": null
+     },
+     {
+      "id": 4186,
+      "name": "Cruiser Lower",
+      "difficulty": "blue",
+      "open": false,
+      "groomed": false,
+      "trailWork": false,
+      "info": null,
+      "length": null
+     },
+     {
+      "id": 4187,
+      "name": "Gear Jammer Lower",
+      "difficulty": "blue",
+      "open": false,
+      "groomed": false,
+      "trailWork": false,
+      "info": null,
+      "length": null
+     },
+     {
+      "id": 4185,
+      "name": "Grubstake",
+      "difficulty": "blue",
+      "open": false,
+      "groomed": false,
+      "trailWork": false,
+      "info": null,
+      "length": null
+     },
+     {
+      "id": 4125,
+      "name": "Mainline Upper",
+      "difficulty": "blue",
+      "open": false,
+      "groomed": false,
+      "trailWork": false,
+      "info": null,
+      "length": null
+     },
+     {
+      "id": 4188,
+      "name": "School Marm",
+      "difficulty": "blue",
+      "open": false,
+      "groomed": false,
+      "trailWork": false,
+      "info": null,
+      "length": null
+     },
+     {
+      "id": 5764,
+      "name": "Shorthorn",
+      "difficulty": "blue",
+      "open": false,
+      "groomed": false,
+      "trailWork": false,
+      "info": null,
+      "length": null
+     }
+    ]
+   },
+   {
+    "id": 292,
+    "name": "Excelerator / Catskinner / Blackcomb Gondola - Upper",
+    "mountain": "Blackcomb",
+    "trails": [
+     {
+      "id": 4128,
+      "name": "Big Easy",
+      "difficulty": "green",
+      "open": true,
+      "groomed": true,
+      "trailWork": true,
+      "info": null,
+      "length": null
+     },
+     {
+      "id": 12100,
+      "name": "Catskinner Traverse",
+      "difficulty": "green",
+      "open": true,
+      "groomed": true,
+      "trailWork": true,
+      "info": null,
+      "length": null
+     },
+     {
+      "id": 4117,
+      "name": "Come-a-long",
+      "difficulty": "green",
+      "open": true,
+      "groomed": true,
+      "trailWork": true,
+      "info": null,
+      "length": null
+     },
+     {
+      "id": 4233,
+      "name": "Crosscut",
+      "difficulty": "green",
+      "open": true,
+      "groomed": true,
+      "trailWork": true,
+      "info": null,
+      "length": null
+     },
+     {
+      "id": 12103,
+      "name": "Dale's Way",
+      "difficulty": "green",
+      "open": false,
+      "groomed": false,
+      "trailWork": false,
+      "info": null,
+      "length": null
+     },
+     {
+      "id": 5756,
+      "name": "Download Road",
+      "difficulty": "green",
+      "open": false,
+      "groomed": false,
+      "trailWork": false,
+      "info": null,
+      "length": null
+     },
+     {
+      "id": 6951,
+      "name": "Easy Out",
+      "difficulty": "green",
+      "open": true,
+      "groomed": true,
+      "trailWork": true,
+      "info": null,
+      "length": null
+     },
+     {
+      "id": 4115,
+      "name": "Greenline Mid",
+      "difficulty": "green",
+      "open": true,
+      "groomed": true,
+      "trailWork": true,
+      "info": null,
+      "length": null
+     },
+     {
+      "id": 4116,
+      "name": "Greenline Upper",
+      "difficulty": "green",
+      "open": true,
+      "groomed": true,
+      "trailWork": true,
+      "info": null,
+      "length": null
+     },
+     {
+      "id": 12337,
+      "name": "Magic Castle",
+      "difficulty": "green",
+      "open": true,
+      "groomed": true,
+      "trailWork": true,
+      "info": null,
+      "length": null
+     },
+     {
+      "id": 11480,
+      "name": "Magic Castle Green",
+      "difficulty": "green",
+      "open": true,
+      "groomed": true,
+      "trailWork": true,
+      "info": null,
+      "length": null
+     },
+     {
+      "id": 12105,
+      "name": "Over Easy",
+      "difficulty": "green",
+      "open": true,
+      "groomed": true,
+      "trailWork": true,
+      "info": null,
+      "length": null
+     },
+     {
+      "id": 4132,
+      "name": "Sunnyside Up",
+      "difficulty": "green",
+      "open": false,
+      "groomed": false,
+      "trailWork": false,
+      "info": null,
+      "length": null
+     },
+     {
+      "id": 4140,
+      "name": "Sunset Boulevard",
+      "difficulty": "green",
+      "open": true,
+      "groomed": true,
+      "trailWork": true,
+      "info": null,
+      "length": null
+     },
+     {
+      "id": 4112,
+      "name": "Buzz Cut",
+      "difficulty": "blue",
+      "open": true,
+      "groomed": false,
+      "trailWork": false,
+      "info": null,
+      "length": null
+     },
+     {
+      "id": 5733,
+      "name": "Countdown",
+      "difficulty": "blue",
+      "open": true,
+      "groomed": true,
+      "trailWork": true,
+      "info": null,
+      "length": null
+     },
+     {
+      "id": 12101,
+      "name": "Cruiser Bypass",
+      "difficulty": "blue",
+      "open": true,
+      "groomed": true,
+      "trailWork": true,
+      "info": null,
+      "length": null
+     },
+     {
+      "id": 5736,
+      "name": "Cruiser Rolls",
+      "difficulty": "blue",
+      "open": false,
+      "groomed": false,
+      "trailWork": false,
+      "info": null,
+      "length": null
+     },
+     {
+      "id": 12102,
+      "name": "Cruiser Snoozer",
+      "difficulty": "blue",
+      "open": true,
+      "groomed": true,
+      "trailWork": true,
+      "info": null,
+      "length": null
+     },
+     {
+      "id": 4114,
+      "name": "Cruiser Upper",
+      "difficulty": "blue",
+      "open": true,
+      "groomed": false,
+      "trailWork": false,
+      "info": null,
+      "length": null
+     },
+     {
+      "id": 5737,
+      "name": "Espresso",
+      "difficulty": "blue",
+      "open": false,
+      "groomed": false,
+      "trailWork": false,
+      "info": null,
+      "length": null
+     },
+     {
+      "id": 4118,
+      "name": "Honeycomb Lower",
+      "difficulty": "blue",
+      "open": false,
+      "groomed": false,
+      "trailWork": false,
+      "info": null,
+      "length": null
+     },
+     {
+      "id": 4119,
+      "name": "Honeycomb Upper",
+      "difficulty": "blue",
+      "open": true,
+      "groomed": false,
+      "trailWork": false,
+      "info": null,
+      "length": null
+     },
+     {
+      "id": 4121,
+      "name": "Jackpot",
+      "difficulty": "blue",
+      "open": true,
+      "groomed": true,
+      "trailWork": true,
+      "info": null,
+      "length": null
+     },
+     {
+      "id": 12104,
+      "name": "Magic Castle Blue",
+      "difficulty": "blue",
+      "open": true,
+      "groomed": true,
+      "trailWork": true,
+      "info": null,
+      "length": null
+     },
+     {
+      "id": 5738,
+      "name": "Racer Alley",
+      "difficulty": "blue",
+      "open": true,
+      "groomed": true,
+      "trailWork": true,
+      "info": null,
+      "length": null
+     },
+     {
+      "id": 4120,
+      "name": "Ross' Gold",
+      "difficulty": "blue",
+      "open": false,
+      "groomed": true,
+      "trailWork": true,
+      "info": null,
+      "length": null
+     },
+     {
+      "id": 12106,
+      "name": "Sea to Sky Railway",
+      "difficulty": "blue",
+      "open": true,
+      "groomed": true,
+      "trailWork": true,
+      "info": null,
+      "length": null
+     },
+     {
+      "id": 4138,
+      "name": "Slingshot",
+      "difficulty": "blue",
+      "open": false,
+      "groomed": false,
+      "trailWork": false,
+      "info": null,
+      "length": null
+     },
+     {
+      "id": 5735,
+      "name": "Slingshot Connector",
+      "difficulty": "blue",
+      "open": false,
+      "groomed": false,
+      "trailWork": false,
+      "info": null,
+      "length": null
+     },
+     {
+      "id": 4122,
+      "name": "Springboard",
+      "difficulty": "blue",
+      "open": true,
+      "groomed": true,
+      "trailWork": true,
+      "info": null,
+      "length": null
+     },
+     {
+      "id": 4123,
+      "name": "Stoker",
+      "difficulty": "blue",
+      "open": false,
+      "groomed": false,
+      "trailWork": false,
+      "info": null,
+      "length": null
+     },
+     {
+      "id": 12107,
+      "name": "Stoker Rolls",
+      "difficulty": "blue",
+      "open": false,
+      "groomed": false,
+      "trailWork": false,
+      "info": null,
+      "length": null
+     },
+     {
+      "id": 12158,
+      "name": "Strawline",
+      "difficulty": "blue",
+      "open": false,
+      "groomed": false,
+      "trailWork": false,
+      "info": null,
+      "length": null
+     },
+     {
+      "id": 12108,
+      "name": "Zig Zag Foon Alley",
+      "difficulty": "blue",
+      "open": true,
+      "groomed": true,
+      "trailWork": true,
+      "info": null,
+      "length": null
+     },
+     {
+      "id": 4126,
+      "name": "Zig Zag Lower",
+      "difficulty": "blue",
+      "open": true,
+      "groomed": true,
+      "trailWork": true,
+      "info": null,
+      "length": null
+     },
+     {
+      "id": 4127,
+      "name": "Zig Zag Upper",
+      "difficulty": "blue",
+      "open": true,
+      "groomed": true,
+      "trailWork": true,
+      "info": null,
+      "length": null
+     },
+     {
+      "id": 5739,
+      "name": "Bark Sandwich",
+      "difficulty": "black",
+      "open": true,
+      "groomed": false,
+      "trailWork": false,
+      "info": null,
+      "length": null
+     },
+     {
+      "id": 5740,
+      "name": "Black Magic",
+      "difficulty": "black",
+      "open": false,
+      "groomed": false,
+      "trailWork": false,
+      "info": null,
+      "length": null
+     },
+     {
+      "id": 4129,
+      "name": "Catskinner",
+      "difficulty": "black",
+      "open": true,
+      "groomed": true,
+      "trailWork": true,
+      "info": null,
+      "length": null
+     },
+     {
+      "id": 5741,
+      "name": "Cruiser Bumps",
+      "difficulty": "black",
+      "open": false,
+      "groomed": false,
+      "trailWork": false,
+      "info": null,
+      "length": null
+     },
+     {
+      "id": 5742,
+      "name": "Freefall",
+      "difficulty": "black",
+      "open": false,
+      "groomed": false,
+      "trailWork": false,
+      "info": null,
+      "length": null
+     },
+     {
+      "id": 5743,
+      "name": "Gear Jammer Upper",
+      "difficulty": "black",
+      "open": false,
+      "groomed": false,
+      "trailWork": false,
+      "info": null,
+      "length": null
+     },
+     {
+      "id": 5744,
+      "name": "Gnarly Knots",
+      "difficulty": "black",
+      "open": false,
+      "groomed": false,
+      "trailWork": false,
+      "info": null,
+      "length": null
+     },
+     {
+      "id": 5745,
+      "name": "Little Cub",
+      "difficulty": "black",
+      "open": false,
+      "groomed": false,
+      "trailWork": false,
+      "info": null,
+      "length": null
+     },
+     {
+      "id": 5747,
+      "name": "Raptor's Ride",
+      "difficulty": "black",
+      "open": false,
+      "groomed": false,
+      "trailWork": false,
+      "info": null,
+      "length": null
+     },
+     {
+      "id": 5748,
+      "name": "Renegade",
+      "difficulty": "black",
+      "open": false,
+      "groomed": false,
+      "trailWork": false,
+      "info": null,
+      "length": null
+     },
+     {
+      "id": 5749,
+      "name": "So Sweet",
+      "difficulty": "black",
+      "open": false,
+      "groomed": false,
+      "trailWork": false,
+      "info": null,
+      "length": null
+     },
+     {
+      "id": 4124,
+      "name": "Stoker - Bumps",
+      "difficulty": "black",
+      "open": false,
+      "groomed": false,
+      "trailWork": false,
+      "info": null,
+      "length": null
+     },
+     {
+      "id": 5751,
+      "name": "Undercut",
+      "difficulty": "black",
+      "open": false,
+      "groomed": false,
+      "trailWork": false,
+      "info": null,
+      "length": null
+     },
+     {
+      "id": 5752,
+      "name": "Watch Out",
+      "difficulty": "black",
+      "open": true,
+      "groomed": false,
+      "trailWork": false,
+      "info": null,
+      "length": null
+     },
+     {
+      "id": 5753,
+      "name": "Where's Joe",
+      "difficulty": "black",
+      "open": true,
+      "groomed": false,
+      "trailWork": false,
+      "info": null,
+      "length": null
+     },
+     {
+      "id": 5755,
+      "name": "Yard Sale",
+      "difficulty": "black",
+      "open": true,
+      "groomed": false,
+      "trailWork": false,
+      "info": null,
+      "length": null
+     },
+     {
+      "id": 4130,
+      "name": "Choker Park",
+      "difficulty": "park",
+      "open": false,
+      "groomed": true,
+      "trailWork": true,
+      "info": null,
+      "length": null
+     },
+     {
+      "id": 11314,
+      "name": "Grey Line",
+      "difficulty": "park",
+      "open": false,
+      "groomed": false,
+      "trailWork": false,
+      "info": null,
+      "length": null
+     },
+     {
+      "id": 4137,
+      "name": "Highest Level",
+      "difficulty": "park",
+      "open": false,
+      "groomed": false,
+      "trailWork": false,
+      "info": null,
+      "length": null
+     },
+     {
+      "id": 4139,
+      "name": "Mini Pipe",
+      "difficulty": "park",
+      "open": false,
+      "groomed": false,
+      "trailWork": false,
+      "info": null,
+      "length": null
+     }
+    ]
+   },
+   {
+    "id": 301,
+    "name": "Jersey Cream",
+    "mountain": "Blackcomb",
+    "trails": [
+     {
+      "id": 5708,
+      "name": "Blackcomb Race Centre",
+      "difficulty": "blue",
+      "open": false,
+      "groomed": true,
+      "trailWork": true,
+      "info": null,
+      "length": null
+     },
+     {
+      "id": 5707,
+      "name": "Cougar Milk",
+      "difficulty": "blue",
+      "open": true,
+      "groomed": true,
+      "trailWork": true,
+      "info": null,
+      "length": null
+     },
+     {
+      "id": 12124,
+      "name": "Jersey Cream Lower",
+      "difficulty": "blue",
+      "open": true,
+      "groomed": true,
+      "trailWork": true,
+      "info": null,
+      "length": null
+     },
+     {
+      "id": 4234,
+      "name": "Jersey Cream Upper",
+      "difficulty": "blue",
+      "open": true,
+      "groomed": true,
+      "trailWork": true,
+      "info": null,
+      "length": null
+     },
+     {
+      "id": 12156,
+      "name": "Wally World",
+      "difficulty": "blue",
+      "open": true,
+      "groomed": false,
+      "trailWork": false,
+      "info": null,
+      "length": null
+     },
+     {
+      "id": 4235,
+      "name": "Wishbone",
+      "difficulty": "blue",
+      "open": true,
+      "groomed": true,
+      "trailWork": true,
+      "info": null,
+      "length": null
+     },
+     {
+      "id": 4213,
+      "name": "Blowdown",
+      "difficulty": "black",
+      "open": true,
+      "groomed": false,
+      "trailWork": false,
+      "info": null,
+      "length": null
+     },
+     {
+      "id": 5706,
+      "name": "Jersey Cream Wall",
+      "difficulty": "black",
+      "open": true,
+      "groomed": false,
+      "trailWork": false,
+      "info": null,
+      "length": null
+     },
+     {
+      "id": 4223,
+      "name": "Staircase",
+      "difficulty": "black",
+      "open": true,
+      "groomed": false,
+      "trailWork": false,
+      "info": null,
+      "length": null
+     },
+     {
+      "id": 4224,
+      "name": "The Bite",
+      "difficulty": "black",
+      "open": true,
+      "groomed": false,
+      "trailWork": false,
+      "info": null,
+      "length": null
+     }
+    ]
+   },
+   {
+    "id": 295,
+    "name": "Crystal Ridge",
+    "mountain": "Blackcomb",
+    "trails": [
+     {
+      "id": 4155,
+      "name": "Crystal Road",
+      "difficulty": "green",
+      "open": true,
+      "groomed": true,
+      "trailWork": true,
+      "info": null,
+      "length": null
+     },
+     {
+      "id": 4153,
+      "name": "Backstage Pass",
+      "difficulty": "blue",
+      "open": true,
+      "groomed": false,
+      "trailWork": false,
+      "info": null,
+      "length": null
+     },
+     {
+      "id": 4154,
+      "name": "Crystal Glide",
+      "difficulty": "blue",
+      "open": true,
+      "groomed": true,
+      "trailWork": true,
+      "info": null,
+      "length": null
+     },
+     {
+      "id": 4156,
+      "name": "Glacier Road Lower",
+      "difficulty": "blue",
+      "open": true,
+      "groomed": true,
+      "trailWork": true,
+      "info": null,
+      "length": null
+     },
+     {
+      "id": 5836,
+      "name": "Glacier Road Mid",
+      "difficulty": "blue",
+      "open": true,
+      "groomed": true,
+      "trailWork": true,
+      "info": null,
+      "length": null
+     },
+     {
+      "id": 4164,
+      "name": "Ridge Runner Lower",
+      "difficulty": "blue",
+      "open": true,
+      "groomed": true,
+      "trailWork": true,
+      "info": null,
+      "length": null
+     },
+     {
+      "id": 4165,
+      "name": "Ridge Runner Upper",
+      "difficulty": "blue",
+      "open": true,
+      "groomed": true,
+      "trailWork": true,
+      "info": null,
+      "length": null
+     },
+     {
+      "id": 12089,
+      "name": "Rock & Roll Lower",
+      "difficulty": "blue",
+      "open": true,
+      "groomed": false,
+      "trailWork": false,
+      "info": null,
+      "length": null
+     },
+     {
+      "id": 4166,
+      "name": "Rock & Roll Upper",
+      "difficulty": "blue",
+      "open": true,
+      "groomed": false,
+      "trailWork": false,
+      "info": null,
+      "length": null
+     },
+     {
+      "id": 4159,
+      "name": "Straight Shot Lower",
+      "difficulty": "blue",
+      "open": false,
+      "groomed": false,
+      "trailWork": false,
+      "info": null,
+      "length": null
+     },
+     {
+      "id": 4168,
+      "name": "Trapline Lower",
+      "difficulty": "blue",
+      "open": true,
+      "groomed": true,
+      "trailWork": true,
+      "info": null,
+      "length": null
+     },
+     {
+      "id": 4169,
+      "name": "Trapline Upper",
+      "difficulty": "blue",
+      "open": true,
+      "groomed": true,
+      "trailWork": true,
+      "info": null,
+      "length": null
+     },
+     {
+      "id": 4170,
+      "name": "Twist & Shout",
+      "difficulty": "blue",
+      "open": false,
+      "groomed": false,
+      "trailWork": false,
+      "info": null,
+      "length": null
+     },
+     {
+      "id": 12090,
+      "name": "White Light Lower",
+      "difficulty": "blue",
+      "open": false,
+      "groomed": false,
+      "trailWork": false,
+      "info": null,
+      "length": null
+     },
+     {
+      "id": 4160,
+      "name": "White Light Upper",
+      "difficulty": "blue",
+      "open": true,
+      "groomed": false,
+      "trailWork": false,
+      "info": null,
+      "length": null
+     },
+     {
+      "id": 4152,
+      "name": "Arthur's Choice",
+      "difficulty": "black",
+      "open": false,
+      "groomed": false,
+      "trailWork": false,
+      "info": null,
+      "length": null
+     },
+     {
+      "id": 12087,
+      "name": "Glacier Road Upper",
+      "difficulty": "black",
+      "open": true,
+      "groomed": true,
+      "trailWork": true,
+      "info": null,
+      "length": null
+     },
+     {
+      "id": 4158,
+      "name": "Log Jam",
+      "difficulty": "black",
+      "open": true,
+      "groomed": false,
+      "trailWork": false,
+      "info": null,
+      "length": null
+     },
+     {
+      "id": 4163,
+      "name": "Rider's Revenge",
+      "difficulty": "black",
+      "open": true,
+      "groomed": false,
+      "trailWork": false,
+      "info": null,
+      "length": null
+     },
+     {
+      "id": 4167,
+      "name": "Straight Shot Upper",
+      "difficulty": "black",
+      "open": true,
+      "groomed": false,
+      "trailWork": false,
+      "info": null,
+      "length": null
+     },
+     {
+      "id": 4161,
+      "name": "Outer Limits",
+      "difficulty": "double-black",
+      "open": false,
+      "groomed": false,
+      "trailWork": false,
+      "info": null,
+      "length": null
+     }
+    ]
+   },
+   {
+    "id": 290,
+    "name": "7th Heaven",
+    "mountain": "Blackcomb",
+    "trails": [
+     {
+      "id": 4082,
+      "name": "7th Avenue",
+      "difficulty": "green",
+      "open": true,
+      "groomed": true,
+      "trailWork": true,
+      "info": null,
+      "length": null
+     },
+     {
+      "id": 4136,
+      "name": "Expressway",
+      "difficulty": "green",
+      "open": true,
+      "groomed": true,
+      "trailWork": true,
+      "info": null,
+      "length": null
+     },
+     {
+      "id": 5734,
+      "name": "Last Resort",
+      "difficulty": "green",
+      "open": true,
+      "groomed": true,
+      "trailWork": true,
+      "info": null,
+      "length": null
+     },
+     {
+      "id": 4085,
+      "name": "Southside Green",
+      "difficulty": "green",
+      "open": true,
+      "groomed": true,
+      "trailWork": true,
+      "info": null,
+      "length": null
+     },
+     {
+      "id": 4089,
+      "name": "Cloud Nine Lower",
+      "difficulty": "blue",
+      "open": true,
+      "groomed": true,
+      "trailWork": true,
+      "info": null,
+      "length": null
+     },
+     {
+      "id": 4094,
+      "name": "Cloud Nine Upper",
+      "difficulty": "blue",
+      "open": true,
+      "groomed": false,
+      "trailWork": false,
+      "info": null,
+      "length": null
+     },
+     {
+      "id": 4086,
+      "name": "Hugh's Heaven Lower",
+      "difficulty": "blue",
+      "open": true,
+      "groomed": true,
+      "trailWork": true,
+      "info": null,
+      "length": null
+     },
+     {
+      "id": 4087,
+      "name": "Hugh's Heaven Upper",
+      "difficulty": "blue",
+      "open": true,
+      "groomed": true,
+      "trailWork": true,
+      "info": null,
+      "length": null
+     },
+     {
+      "id": 4090,
+      "name": "Panorama Lower",
+      "difficulty": "blue",
+      "open": true,
+      "groomed": true,
+      "trailWork": true,
+      "info": null,
+      "length": null
+     },
+     {
+      "id": 12085,
+      "name": "Panorama Mid",
+      "difficulty": "blue",
+      "open": true,
+      "groomed": true,
+      "trailWork": true,
+      "info": null,
+      "length": null
+     },
+     {
+      "id": 4091,
+      "name": "Panorama Upper",
+      "difficulty": "blue",
+      "open": true,
+      "groomed": true,
+      "trailWork": true,
+      "info": null,
+      "length": null
+     },
+     {
+      "id": 4092,
+      "name": "Sluiceway",
+      "difficulty": "blue",
+      "open": true,
+      "groomed": false,
+      "trailWork": false,
+      "info": null,
+      "length": null
+     },
+     {
+      "id": 4083,
+      "name": "Angel Dust",
+      "difficulty": "black",
+      "open": true,
+      "groomed": false,
+      "trailWork": false,
+      "info": null,
+      "length": null
+     },
+     {
+      "id": 4084,
+      "name": "Everglades",
+      "difficulty": "black",
+      "open": true,
+      "groomed": false,
+      "trailWork": false,
+      "info": null,
+      "length": null
+     },
+     {
+      "id": 4088,
+      "name": "Lakeside Bowl",
+      "difficulty": "black",
+      "open": true,
+      "groomed": false,
+      "trailWork": false,
+      "info": null,
+      "length": null
+     },
+     {
+      "id": 12084,
+      "name": "Lakeside Traverse",
+      "difficulty": "black",
+      "open": true,
+      "groomed": false,
+      "trailWork": false,
+      "info": null,
+      "length": null
+     },
+     {
+      "id": 4093,
+      "name": "Sunburn",
+      "difficulty": "black",
+      "open": true,
+      "groomed": false,
+      "trailWork": false,
+      "info": null,
+      "length": null
+     },
+     {
+      "id": 4095,
+      "name": "Xhiggy's Meadow",
+      "difficulty": "black",
+      "open": true,
+      "groomed": false,
+      "trailWork": false,
+      "info": null,
+      "length": null
+     }
+    ]
+   },
+   {
+    "id": 299,
+    "name": "Glacier / Showcase",
+    "mountain": "Blackcomb",
+    "trails": [
+     {
+      "id": 4214,
+      "name": "Blue Line",
+      "difficulty": "blue",
+      "open": true,
+      "groomed": true,
+      "trailWork": true,
+      "info": null,
+      "length": null
+     },
+     {
+      "id": 4215,
+      "name": "Crystal Traverse",
+      "difficulty": "blue",
+      "open": true,
+      "groomed": true,
+      "trailWork": true,
+      "info": null,
+      "length": null
+     },
+     {
+      "id": 12116,
+      "name": "Rock Alley",
+      "difficulty": "blue",
+      "open": true,
+      "groomed": true,
+      "trailWork": true,
+      "info": null,
+      "length": null
+     },
+     {
+      "id": 5721,
+      "name": "Blackcomb Glacier",
+      "difficulty": "black",
+      "open": false,
+      "groomed": false,
+      "trailWork": false,
+      "info": null,
+      "length": null
+     },
+     {
+      "id": 5722,
+      "name": "Brownlie Basin",
+      "difficulty": "black",
+      "open": true,
+      "groomed": false,
+      "trailWork": false,
+      "info": null,
+      "length": null
+     },
+     {
+      "id": 4216,
+      "name": "Dakine",
+      "difficulty": "black",
+      "open": true,
+      "groomed": false,
+      "trailWork": false,
+      "info": null,
+      "length": null
+     },
+     {
+      "id": 4217,
+      "name": "Dave's Day Off",
+      "difficulty": "black",
+      "open": true,
+      "groomed": false,
+      "trailWork": false,
+      "info": null,
+      "length": null
+     },
+     {
+      "id": 4218,
+      "name": "Davies Dervish",
+      "difficulty": "black",
+      "open": true,
+      "groomed": false,
+      "trailWork": false,
+      "info": null,
+      "length": null
+     },
+     {
+      "id": 4219,
+      "name": "Entrance to Blackcomb Glacier",
+      "difficulty": "black",
+      "open": false,
+      "groomed": false,
+      "trailWork": false,
+      "info": null,
+      "length": null
+     },
+     {
+      "id": 12112,
+      "name": "Entrance to Grey Zone",
+      "difficulty": "black",
+      "open": true,
+      "groomed": false,
+      "trailWork": false,
+      "info": null,
+      "length": null
+     },
+     {
+      "id": 4220,
+      "name": "Glacier Drive Lower",
+      "difficulty": "black",
+      "open": true,
+      "groomed": false,
+      "trailWork": false,
+      "info": null,
+      "length": null
+     },
+     {
+      "id": 5720,
+      "name": "Glacier Drive Upper",
+      "difficulty": "black",
+      "open": true,
+      "groomed": true,
+      "trailWork": true,
+      "info": null,
+      "length": null
+     },
+     {
+      "id": 12113,
+      "name": "Grey Zone",
+      "difficulty": "black",
+      "open": true,
+      "groomed": false,
+      "trailWork": false,
+      "info": null,
+      "length": null
+     },
+     {
+      "id": 8125,
+      "name": "Overbite",
+      "difficulty": "black",
+      "open": true,
+      "groomed": false,
+      "trailWork": false,
+      "info": null,
+      "length": null
+     },
+     {
+      "id": 4251,
+      "name": "Quasar",
+      "difficulty": "black",
+      "open": true,
+      "groomed": false,
+      "trailWork": false,
+      "info": null,
+      "length": null
+     },
+     {
+      "id": 4254,
+      "name": "Secret Bassin",
+      "difficulty": "black",
+      "open": true,
+      "groomed": false,
+      "trailWork": false,
+      "info": null,
+      "length": null
+     },
+     {
+      "id": 4253,
+      "name": "Secret Bowl",
+      "difficulty": "black",
+      "open": true,
+      "groomed": false,
+      "trailWork": false,
+      "info": null,
+      "length": null
+     },
+     {
+      "id": 4222,
+      "name": "Showcase",
+      "difficulty": "black",
+      "open": false,
+      "groomed": false,
+      "trailWork": false,
+      "info": null,
+      "length": null
+     },
+     {
+      "id": 12117,
+      "name": "Showcase Bowl",
+      "difficulty": "black",
+      "open": false,
+      "groomed": false,
+      "trailWork": false,
+      "info": null,
+      "length": null
+     },
+     {
+      "id": 12118,
+      "name": "Showcase Traverse",
+      "difficulty": "black",
+      "open": false,
+      "groomed": false,
+      "trailWork": false,
+      "info": null,
+      "length": null
+     },
+     {
+      "id": 5725,
+      "name": "Blow Hole",
+      "difficulty": "double-black",
+      "open": false,
+      "groomed": false,
+      "trailWork": false,
+      "info": null,
+      "length": null
+     },
+     {
+      "id": 12111,
+      "name": "Cougar Chutes",
+      "difficulty": "double-black",
+      "open": true,
+      "groomed": false,
+      "trailWork": false,
+      "info": null,
+      "length": null
+     },
+     {
+      "id": 5726,
+      "name": "Diamond Bowl",
+      "difficulty": "double-black",
+      "open": false,
+      "groomed": false,
+      "trailWork": false,
+      "info": null,
+      "length": null
+     },
+     {
+      "id": 5727,
+      "name": "Garnet Bowl",
+      "difficulty": "double-black",
+      "open": false,
+      "groomed": false,
+      "trailWork": false,
+      "info": null,
+      "length": null
+     },
+     {
+      "id": 12114,
+      "name": "Horstman Face",
+      "difficulty": "double-black",
+      "open": true,
+      "groomed": false,
+      "trailWork": false,
+      "info": null,
+      "length": null
+     },
+     {
+      "id": 4250,
+      "name": "Jersey Cream Bowl",
+      "difficulty": "double-black",
+      "open": true,
+      "groomed": false,
+      "trailWork": false,
+      "info": null,
+      "length": null
+     },
+     {
+      "id": 4221,
+      "name": "Pakalolo",
+      "difficulty": "double-black",
+      "open": true,
+      "groomed": false,
+      "trailWork": false,
+      "info": null,
+      "length": null
+     },
+     {
+      "id": 5728,
+      "name": "Ruby Bowl",
+      "difficulty": "double-black",
+      "open": false,
+      "groomed": false,
+      "trailWork": false,
+      "info": null,
+      "length": null
+     },
+     {
+      "id": 5729,
+      "name": "Sapphire Bowl",
+      "difficulty": "double-black",
+      "open": false,
+      "groomed": false,
+      "trailWork": false,
+      "info": null,
+      "length": null
+     },
+     {
+      "id": 4252,
+      "name": "Saudan Couloir",
+      "difficulty": "double-black",
+      "open": true,
+      "groomed": false,
+      "trailWork": false,
+      "info": null,
+      "length": null
+     },
+     {
+      "id": 11482,
+      "name": "Spankys Ladder",
+      "difficulty": "double-black",
+      "open": true,
+      "groomed": false,
+      "trailWork": false,
+      "info": null,
+      "length": null
+     },
+     {
+      "id": 4255,
+      "name": "Sylvain",
+      "difficulty": "double-black",
+      "open": true,
+      "groomed": false,
+      "trailWork": false,
+      "info": null,
+      "length": null
+     }
+    ]
+   },
+   {
+    "id": 293,
+    "name": "Learning Areas",
+    "mountain": "Other",
+    "trails": [
+     {
+      "id": 5676,
+      "name": "Super Carpet",
+      "difficulty": "green",
+      "open": true,
+      "groomed": true,
+      "trailWork": true,
+      "info": null,
+      "length": null
+     }
+    ]
+   },
+   {
+    "id": 304,
+    "name": "Fitzsimmons / Whistler Village Gondola - Lower",
+    "mountain": "Whistler",
+    "trails": [
+     {
+      "id": 4249,
+      "name": "Olympic Lower",
+      "difficulty": "green",
+      "open": false,
+      "groomed": false,
+      "trailWork": false,
+      "info": null,
+      "length": null
+     },
+     {
+      "id": 4248,
+      "name": "Crabapple Lower",
+      "difficulty": "blue",
+      "open": false,
+      "groomed": false,
+      "trailWork": false,
+      "info": null,
+      "length": null
+     },
+     {
+      "id": 4193,
+      "name": "Crabapple Mid",
+      "difficulty": "blue",
+      "open": false,
+      "groomed": false,
+      "trailWork": false,
+      "info": null,
+      "length": null
+     },
+     {
+      "id": 12109,
+      "name": "Crabapple Upper",
+      "difficulty": "blue",
+      "open": false,
+      "groomed": false,
+      "trailWork": false,
+      "info": null,
+      "length": null
+     },
+     {
+      "id": 12110,
+      "name": "Northern Lights Lower",
+      "difficulty": "blue",
+      "open": false,
+      "groomed": false,
+      "trailWork": false,
+      "info": null,
+      "length": null
+     }
+    ]
+   },
+   {
+    "id": 296,
+    "name": "Emerald / Garbanzo / Village Gondola - Upper",
+    "mountain": "Whistler",
+    "trails": [
+     {
+      "id": 12092,
+      "name": "Ego Bowl Lower",
+      "difficulty": "green",
+      "open": true,
+      "groomed": true,
+      "trailWork": true,
+      "info": null,
+      "length": null
+     },
+     {
+      "id": 4175,
+      "name": "Ego Bowl Upper",
+      "difficulty": "green",
+      "open": true,
+      "groomed": true,
+      "trailWork": true,
+      "info": null,
+      "length": null
+     },
+     {
+      "id": 4181,
+      "name": "Marmot",
+      "difficulty": "green",
+      "open": true,
+      "groomed": true,
+      "trailWork": true,
+      "info": null,
+      "length": null
+     },
+     {
+      "id": 4211,
+      "name": "Olympic Upper",
+      "difficulty": "green",
+      "open": true,
+      "groomed": true,
+      "trailWork": true,
+      "info": null,
+      "length": null
+     },
+     {
+      "id": 12095,
+      "name": "Pig Alley",
+      "difficulty": "green",
+      "open": true,
+      "groomed": true,
+      "trailWork": true,
+      "info": null,
+      "length": null
+     },
+     {
+      "id": 4180,
+      "name": "Ratfink - Lower",
+      "difficulty": "green",
+      "open": true,
+      "groomed": true,
+      "trailWork": true,
+      "info": null,
+      "length": null
+     },
+     {
+      "id": 4232,
+      "name": "Sidewinder",
+      "difficulty": "green",
+      "open": true,
+      "groomed": true,
+      "trailWork": true,
+      "info": null,
+      "length": null
+     },
+     {
+      "id": 4199,
+      "name": "Whiskey Jack Lower",
+      "difficulty": "green",
+      "open": true,
+      "groomed": true,
+      "trailWork": true,
+      "info": null,
+      "length": null
+     },
+     {
+      "id": 4212,
+      "name": "Whiskey Jack Upper",
+      "difficulty": "green",
+      "open": true,
+      "groomed": true,
+      "trailWork": true,
+      "info": null,
+      "length": null
+     },
+     {
+      "id": 12091,
+      "name": "Bean Sprout",
+      "difficulty": "blue",
+      "open": false,
+      "groomed": false,
+      "trailWork": false,
+      "info": null,
+      "length": null
+     },
+     {
+      "id": 4171,
+      "name": "Bobcat",
+      "difficulty": "blue",
+      "open": true,
+      "groomed": true,
+      "trailWork": true,
+      "info": null,
+      "length": null
+     },
+     {
+      "id": 4173,
+      "name": "Cougar",
+      "difficulty": "blue",
+      "open": true,
+      "groomed": true,
+      "trailWork": true,
+      "info": null,
+      "length": null
+     },
+     {
+      "id": 5679,
+      "name": "Coyote",
+      "difficulty": "blue",
+      "open": false,
+      "groomed": false,
+      "trailWork": false,
+      "info": null,
+      "length": null
+     },
+     {
+      "id": 6950,
+      "name": "Emerald Forest Lower Entrance",
+      "difficulty": "blue",
+      "open": true,
+      "groomed": true,
+      "trailWork": true,
+      "info": null,
+      "length": null
+     },
+     {
+      "id": 4176,
+      "name": "Emerald Forest Upper Entrance",
+      "difficulty": "blue",
+      "open": true,
+      "groomed": true,
+      "trailWork": true,
+      "info": null,
+      "length": null
+     },
+     {
+      "id": 12093,
+      "name": "Enchanted Forest Adventure Trail",
+      "difficulty": "blue",
+      "open": true,
+      "groomed": false,
+      "trailWork": false,
+      "info": null,
+      "length": null
+     },
+     {
+      "id": 4178,
+      "name": "Green Acres Main",
+      "difficulty": "blue",
+      "open": true,
+      "groomed": true,
+      "trailWork": true,
+      "info": null,
+      "length": null
+     },
+     {
+      "id": 12094,
+      "name": "Green Acres Right",
+      "difficulty": "blue",
+      "open": true,
+      "groomed": false,
+      "trailWork": false,
+      "info": null,
+      "length": null
+     },
+     {
+      "id": 4179,
+      "name": "Jolly Green Giant",
+      "difficulty": "blue",
+      "open": true,
+      "groomed": true,
+      "trailWork": true,
+      "info": null,
+      "length": null
+     },
+     {
+      "id": 4200,
+      "name": "Old Crow",
+      "difficulty": "blue",
+      "open": true,
+      "groomed": true,
+      "trailWork": true,
+      "info": null,
+      "length": null
+     },
+     {
+      "id": 4202,
+      "name": "Ptarmigan",
+      "difficulty": "blue",
+      "open": false,
+      "groomed": false,
+      "trailWork": false,
+      "info": null,
+      "length": null
+     },
+     {
+      "id": 4182,
+      "name": "School Yard",
+      "difficulty": "blue",
+      "open": true,
+      "groomed": false,
+      "trailWork": false,
+      "info": null,
+      "length": null
+     },
+     {
+      "id": 12097,
+      "name": "Seppo's Lower",
+      "difficulty": "blue",
+      "open": false,
+      "groomed": false,
+      "trailWork": false,
+      "info": null,
+      "length": null
+     },
+     {
+      "id": 12096,
+      "name": "Ptarmigan Upper",
+      "difficulty": "black",
+      "open": false,
+      "groomed": false,
+      "trailWork": false,
+      "info": null,
+      "length": null
+     },
+     {
+      "id": 5680,
+      "name": "Ratfink",
+      "difficulty": "black",
+      "open": true,
+      "groomed": false,
+      "trailWork": false,
+      "info": null,
+      "length": null
+     },
+     {
+      "id": 4203,
+      "name": "Raven",
+      "difficulty": "black",
+      "open": false,
+      "groomed": false,
+      "trailWork": false,
+      "info": null,
+      "length": null
+     },
+     {
+      "id": 4204,
+      "name": "Seppo's",
+      "difficulty": "black",
+      "open": false,
+      "groomed": false,
+      "trailWork": false,
+      "info": null,
+      "length": null
+     },
+     {
+      "id": 12098,
+      "name": "Zudrell's",
+      "difficulty": "black",
+      "open": true,
+      "groomed": false,
+      "trailWork": false,
+      "info": null,
+      "length": null
+     },
+     {
+      "id": 4174,
+      "name": "Bobcat Park",
+      "difficulty": "park",
+      "open": false,
+      "groomed": true,
+      "trailWork": true,
+      "info": null,
+      "length": null
+     },
+     {
+      "id": 4172,
+      "name": "Chipmunk Park",
+      "difficulty": "park",
+      "open": true,
+      "groomed": true,
+      "trailWork": true,
+      "info": null,
+      "length": null
+     },
+     {
+      "id": 13139,
+      "name": "Ego Park",
+      "difficulty": "park",
+      "open": true,
+      "groomed": true,
+      "trailWork": true,
+      "info": null,
+      "length": null
+     }
+    ]
+   },
+   {
+    "id": 291,
+    "name": "Big Red / Garbanzo / Village Gondola - Upper",
+    "mountain": "Whistler",
+    "trails": [
+     {
+      "id": 4096,
+      "name": "Banana Peel",
+      "difficulty": "green",
+      "open": true,
+      "groomed": true,
+      "trailWork": true,
+      "info": null,
+      "length": null
+     },
+     {
+      "id": 12148,
+      "name": "Bean Bowl",
+      "difficulty": "green",
+      "open": false,
+      "groomed": false,
+      "trailWork": false,
+      "info": null,
+      "length": null
+     },
+     {
+      "id": 4097,
+      "name": "Bear Cub Lower",
+      "difficulty": "green",
+      "open": false,
+      "groomed": false,
+      "trailWork": false,
+      "info": null,
+      "length": null
+     },
+     {
+      "id": 4098,
+      "name": "Bear Cub Upper",
+      "difficulty": "green",
+      "open": true,
+      "groomed": true,
+      "trailWork": true,
+      "info": null,
+      "length": null
+     },
+     {
+      "id": 4195,
+      "name": "Expressway",
+      "difficulty": "green",
+      "open": true,
+      "groomed": true,
+      "trailWork": true,
+      "info": null,
+      "length": null
+     },
+     {
+      "id": 4104,
+      "name": "Papoose",
+      "difficulty": "green",
+      "open": true,
+      "groomed": true,
+      "trailWork": true,
+      "info": null,
+      "length": null
+     },
+     {
+      "id": 4108,
+      "name": "Pony Trail Bypass",
+      "difficulty": "green",
+      "open": true,
+      "groomed": true,
+      "trailWork": true,
+      "info": null,
+      "length": null
+     },
+     {
+      "id": 4107,
+      "name": "Pony Trail Cat Track",
+      "difficulty": "green",
+      "open": true,
+      "groomed": true,
+      "trailWork": true,
+      "info": null,
+      "length": null
+     },
+     {
+      "id": 4105,
+      "name": "Pony Trail Mid",
+      "difficulty": "green",
+      "open": true,
+      "groomed": true,
+      "trailWork": true,
+      "info": null,
+      "length": null
+     },
+     {
+      "id": 4106,
+      "name": "Pony Trail Upper",
+      "difficulty": "green",
+      "open": true,
+      "groomed": true,
+      "trailWork": true,
+      "info": null,
+      "length": null
+     },
+     {
+      "id": 4109,
+      "name": "Porcupine",
+      "difficulty": "green",
+      "open": true,
+      "groomed": true,
+      "trailWork": true,
+      "info": null,
+      "length": null
+     },
+     {
+      "id": 4207,
+      "name": "Tree Fort",
+      "difficulty": "green",
+      "open": false,
+      "groomed": false,
+      "trailWork": false,
+      "info": null,
+      "length": null
+     },
+     {
+      "id": 4099,
+      "name": "Fisheye Lower",
+      "difficulty": "blue",
+      "open": true,
+      "groomed": true,
+      "trailWork": true,
+      "info": null,
+      "length": null
+     },
+     {
+      "id": 12136,
+      "name": "Fisheye Upper",
+      "difficulty": "blue",
+      "open": true,
+      "groomed": true,
+      "trailWork": true,
+      "info": null,
+      "length": null
+     },
+     {
+      "id": 4100,
+      "name": "Franz's Upper",
+      "difficulty": "blue",
+      "open": true,
+      "groomed": true,
+      "trailWork": true,
+      "info": null,
+      "length": null
+     },
+     {
+      "id": 4102,
+      "name": "Little Red Run Lower",
+      "difficulty": "blue",
+      "open": true,
+      "groomed": true,
+      "trailWork": true,
+      "info": null,
+      "length": null
+     },
+     {
+      "id": 12137,
+      "name": "Little Red Run Upper",
+      "difficulty": "blue",
+      "open": true,
+      "groomed": true,
+      "trailWork": true,
+      "info": null,
+      "length": null
+     },
+     {
+      "id": 4103,
+      "name": "Old Man",
+      "difficulty": "blue",
+      "open": true,
+      "groomed": false,
+      "trailWork": false,
+      "info": null,
+      "length": null
+     },
+     {
+      "id": 4201,
+      "name": "Orange Peel",
+      "difficulty": "blue",
+      "open": true,
+      "groomed": true,
+      "trailWork": true,
+      "info": null,
+      "length": null
+     },
+     {
+      "id": 4206,
+      "name": "Tokum",
+      "difficulty": "blue",
+      "open": false,
+      "groomed": false,
+      "trailWork": false,
+      "info": null,
+      "length": null
+     },
+     {
+      "id": 4191,
+      "name": "Bear Paw",
+      "difficulty": "black",
+      "open": false,
+      "groomed": false,
+      "trailWork": false,
+      "info": null,
+      "length": null
+     },
+     {
+      "id": 12134,
+      "name": "Closed Captions",
+      "difficulty": "black",
+      "open": true,
+      "groomed": false,
+      "trailWork": false,
+      "info": null,
+      "length": null
+     },
+     {
+      "id": 4209,
+      "name": "Dave Murray Downhill Upper",
+      "difficulty": "black",
+      "open": true,
+      "groomed": false,
+      "trailWork": false,
+      "info": null,
+      "length": null
+     },
+     {
+      "id": 12135,
+      "name": "Dave Murray Downhill Weasel",
+      "difficulty": "black",
+      "open": false,
+      "groomed": false,
+      "trailWork": false,
+      "info": null,
+      "length": null
+     },
+     {
+      "id": 5765,
+      "name": "Franz's Meadows",
+      "difficulty": "black",
+      "open": true,
+      "groomed": false,
+      "trailWork": false,
+      "info": null,
+      "length": null
+     },
+     {
+      "id": 4196,
+      "name": "Goat's Gully",
+      "difficulty": "black",
+      "open": false,
+      "groomed": false,
+      "trailWork": false,
+      "info": null,
+      "length": null
+     },
+     {
+      "id": 4101,
+      "name": "Jimmy's Joker",
+      "difficulty": "black",
+      "open": false,
+      "groomed": false,
+      "trailWork": false,
+      "info": null,
+      "length": null
+     },
+     {
+      "id": 12138,
+      "name": "Pale Face",
+      "difficulty": "black",
+      "open": true,
+      "groomed": false,
+      "trailWork": false,
+      "info": null,
+      "length": null
+     },
+     {
+      "id": 4111,
+      "name": "Wild Card",
+      "difficulty": "black",
+      "open": false,
+      "groomed": false,
+      "trailWork": false,
+      "info": null,
+      "length": null
+     }
+    ]
+   },
+   {
+    "id": 294,
+    "name": "Creekside",
+    "mountain": "Whistler",
+    "trails": [
+     {
+      "id": 4143,
+      "name": "Crossroads",
+      "difficulty": "blue",
+      "open": false,
+      "groomed": false,
+      "trailWork": false,
+      "info": null,
+      "length": null
+     },
+     {
+      "id": 4147,
+      "name": "Franz's Lower",
+      "difficulty": "blue",
+      "open": false,
+      "groomed": false,
+      "trailWork": false,
+      "info": null,
+      "length": null
+     },
+     {
+      "id": 12086,
+      "name": "Franz's Mid",
+      "difficulty": "blue",
+      "open": false,
+      "groomed": false,
+      "trailWork": false,
+      "info": null,
+      "length": null
+     },
+     {
+      "id": 5732,
+      "name": "Frondola",
+      "difficulty": "blue",
+      "open": false,
+      "groomed": false,
+      "trailWork": false,
+      "info": null,
+      "length": null
+     },
+     {
+      "id": 4145,
+      "name": "Kadenwood Trail",
+      "difficulty": "blue",
+      "open": false,
+      "groomed": false,
+      "trailWork": false,
+      "info": null,
+      "length": null
+     },
+     {
+      "id": 5731,
+      "name": "Dave Murray Downhill Fallaway",
+      "difficulty": "black",
+      "open": false,
+      "groomed": false,
+      "trailWork": false,
+      "info": null,
+      "length": null
+     },
+     {
+      "id": 4146,
+      "name": "Dave Murray Downhill Lower",
+      "difficulty": "black",
+      "open": false,
+      "groomed": false,
+      "trailWork": false,
+      "info": null,
+      "length": null
+     }
+    ]
+   },
+   {
+    "id": 300,
+    "name": "Harmony",
+    "mountain": "Whistler",
+    "trails": [
+     {
+      "id": 4151,
+      "name": "Pika's Traverse",
+      "difficulty": "green",
+      "open": true,
+      "groomed": true,
+      "trailWork": true,
+      "info": null,
+      "length": null
+     },
+     {
+      "id": 12119,
+      "name": "Blue Road",
+      "difficulty": "blue",
+      "open": true,
+      "groomed": true,
+      "trailWork": true,
+      "info": null,
+      "length": null
+     },
+     {
+      "id": 4228,
+      "name": "GS - Lower",
+      "difficulty": "blue",
+      "open": true,
+      "groomed": true,
+      "trailWork": true,
+      "info": null,
+      "length": null
+     },
+     {
+      "id": 12120,
+      "name": "GS - Upper",
+      "difficulty": "blue",
+      "open": true,
+      "groomed": true,
+      "trailWork": true,
+      "info": null,
+      "length": null
+     },
+     {
+      "id": 4229,
+      "name": "Harmony Piste",
+      "difficulty": "blue",
+      "open": true,
+      "groomed": true,
+      "trailWork": true,
+      "info": null,
+      "length": null
+     },
+     {
+      "id": 4230,
+      "name": "Harmony Ridge",
+      "difficulty": "blue",
+      "open": true,
+      "groomed": true,
+      "trailWork": true,
+      "info": null,
+      "length": null
+     },
+     {
+      "id": 4231,
+      "name": "Krummholz",
+      "difficulty": "blue",
+      "open": true,
+      "groomed": false,
+      "trailWork": false,
+      "info": null,
+      "length": null
+     },
+     {
+      "id": 5985,
+      "name": "Rabbit Tracks",
+      "difficulty": "blue",
+      "open": true,
+      "groomed": false,
+      "trailWork": false,
+      "info": null,
+      "length": null
+     },
+     {
+      "id": 5709,
+      "name": "The Glades",
+      "difficulty": "blue",
+      "open": true,
+      "groomed": false,
+      "trailWork": false,
+      "info": null,
+      "length": null
+     },
+     {
+      "id": 5711,
+      "name": "Boomer Bowl",
+      "difficulty": "black",
+      "open": true,
+      "groomed": false,
+      "trailWork": false,
+      "info": null,
+      "length": null
+     },
+     {
+      "id": 5712,
+      "name": "Camel Humps",
+      "difficulty": "black",
+      "open": true,
+      "groomed": false,
+      "trailWork": false,
+      "info": null,
+      "length": null
+     },
+     {
+      "id": 5713,
+      "name": "Chunky's Choice",
+      "difficulty": "black",
+      "open": true,
+      "groomed": false,
+      "trailWork": false,
+      "info": null,
+      "length": null
+     },
+     {
+      "id": 5988,
+      "name": "Die Hard",
+      "difficulty": "black",
+      "open": true,
+      "groomed": false,
+      "trailWork": false,
+      "info": null,
+      "length": null
+     },
+     {
+      "id": 5983,
+      "name": "Gun Barrels",
+      "difficulty": "black",
+      "open": true,
+      "groomed": false,
+      "trailWork": false,
+      "info": null,
+      "length": null
+     },
+     {
+      "id": 12121,
+      "name": "Harvey's",
+      "difficulty": "black",
+      "open": true,
+      "groomed": false,
+      "trailWork": false,
+      "info": null,
+      "length": null
+     },
+     {
+      "id": 5986,
+      "name": "Kaleidoscope",
+      "difficulty": "black",
+      "open": true,
+      "groomed": false,
+      "trailWork": false,
+      "info": null,
+      "length": null
+     },
+     {
+      "id": 5715,
+      "name": "Little Whistler",
+      "difficulty": "black",
+      "open": true,
+      "groomed": false,
+      "trailWork": false,
+      "info": null,
+      "length": null
+     },
+     {
+      "id": 5716,
+      "name": "Low Roll",
+      "difficulty": "black",
+      "open": true,
+      "groomed": false,
+      "trailWork": false,
+      "info": null,
+      "length": null
+     },
+     {
+      "id": 5717,
+      "name": "McConkey's - Lower",
+      "difficulty": "black",
+      "open": true,
+      "groomed": false,
+      "trailWork": false,
+      "info": null,
+      "length": null
+     },
+     {
+      "id": 12123,
+      "name": "McKonkey's - Upper",
+      "difficulty": "black",
+      "open": true,
+      "groomed": false,
+      "trailWork": false,
+      "info": null,
+      "length": null
+     },
+     {
+      "id": 5718,
+      "name": "Robertson's",
+      "difficulty": "black",
+      "open": true,
+      "groomed": false,
+      "trailWork": false,
+      "info": null,
+      "length": null
+     },
+     {
+      "id": 12225,
+      "name": "Harmony Horseshoes",
+      "difficulty": "double-black",
+      "open": true,
+      "groomed": false,
+      "trailWork": false,
+      "info": null,
+      "length": null
+     }
+    ]
+   },
+   {
+    "id": 302,
+    "name": "Peak / T-bar",
+    "mountain": "Whistler",
+    "trails": [
+     {
+      "id": 5681,
+      "name": "Mathews' Traverse",
+      "difficulty": "green",
+      "open": true,
+      "groomed": true,
+      "trailWork": true,
+      "info": null,
+      "length": null
+     },
+     {
+      "id": 12224,
+      "name": "Peak Traverse",
+      "difficulty": "green",
+      "open": true,
+      "groomed": true,
+      "trailWork": true,
+      "info": null,
+      "length": null
+     },
+     {
+      "id": 5682,
+      "name": "Headwall",
+      "difficulty": "blue",
+      "open": true,
+      "groomed": false,
+      "trailWork": false,
+      "info": null,
+      "length": null
+     },
+     {
+      "id": 12132,
+      "name": "Highway 86 Lower",
+      "difficulty": "blue",
+      "open": true,
+      "groomed": true,
+      "trailWork": true,
+      "info": null,
+      "length": null
+     },
+     {
+      "id": 4144,
+      "name": "Highway 86 Mid",
+      "difficulty": "blue",
+      "open": true,
+      "groomed": true,
+      "trailWork": true,
+      "info": null,
+      "length": null
+     },
+     {
+      "id": 12131,
+      "name": "Highway 86 Upper",
+      "difficulty": "blue",
+      "open": true,
+      "groomed": true,
+      "trailWork": true,
+      "info": null,
+      "length": null
+     },
+     {
+      "id": 4149,
+      "name": "Peak to Creek Lower",
+      "difficulty": "blue",
+      "open": false,
+      "groomed": false,
+      "trailWork": false,
+      "info": null,
+      "length": null
+     },
+     {
+      "id": 4243,
+      "name": "Peak to Creek Upper",
+      "difficulty": "blue",
+      "open": true,
+      "groomed": true,
+      "trailWork": true,
+      "info": null,
+      "length": null
+     },
+     {
+      "id": 5683,
+      "name": "Ridge Run",
+      "difficulty": "blue",
+      "open": false,
+      "groomed": false,
+      "trailWork": false,
+      "info": null,
+      "length": null
+     },
+     {
+      "id": 4239,
+      "name": "T-Bar Run",
+      "difficulty": "blue",
+      "open": true,
+      "groomed": true,
+      "trailWork": true,
+      "info": null,
+      "length": null
+     },
+     {
+      "id": 12127,
+      "name": "Bagel Bowl",
+      "difficulty": "black",
+      "open": true,
+      "groomed": false,
+      "trailWork": false,
+      "info": null,
+      "length": null
+     },
+     {
+      "id": 12128,
+      "name": "Bernie's Bumps",
+      "difficulty": "black",
+      "open": true,
+      "groomed": false,
+      "trailWork": false,
+      "info": null,
+      "length": null
+     },
+     {
+      "id": 5686,
+      "name": "Doom",
+      "difficulty": "black",
+      "open": true,
+      "groomed": false,
+      "trailWork": false,
+      "info": null,
+      "length": null
+     },
+     {
+      "id": 5687,
+      "name": "Dusty's Descent",
+      "difficulty": "black",
+      "open": false,
+      "groomed": false,
+      "trailWork": false,
+      "info": null,
+      "length": null
+     },
+     {
+      "id": 12130,
+      "name": "Glacier Bowl",
+      "difficulty": "black",
+      "open": true,
+      "groomed": false,
+      "trailWork": false,
+      "info": null,
+      "length": null
+     },
+     {
+      "id": 12129,
+      "name": "Gloom",
+      "difficulty": "black",
+      "open": true,
+      "groomed": false,
+      "trailWork": false,
+      "info": null,
+      "length": null
+     },
+     {
+      "id": 5689,
+      "name": "Grand Finale",
+      "difficulty": "black",
+      "open": true,
+      "groomed": false,
+      "trailWork": false,
+      "info": null,
+      "length": null
+     },
+     {
+      "id": 4237,
+      "name": "Shale Slope",
+      "difficulty": "black",
+      "open": true,
+      "groomed": false,
+      "trailWork": false,
+      "info": null,
+      "length": null
+     },
+     {
+      "id": 4238,
+      "name": "Surprise",
+      "difficulty": "black",
+      "open": true,
+      "groomed": false,
+      "trailWork": false,
+      "info": null,
+      "length": null
+     },
+     {
+      "id": 12133,
+      "name": "T-Bar Bowl",
+      "difficulty": "black",
+      "open": true,
+      "groomed": false,
+      "trailWork": false,
+      "info": null,
+      "length": null
+     },
+     {
+      "id": 4242,
+      "name": "The Saddle",
+      "difficulty": "black",
+      "open": true,
+      "groomed": true,
+      "trailWork": true,
+      "info": null,
+      "length": null
+     },
+     {
+      "id": 5691,
+      "name": "West Bowl",
+      "difficulty": "black",
+      "open": true,
+      "groomed": false,
+      "trailWork": false,
+      "info": null,
+      "length": null
+     },
+     {
+      "id": 5692,
+      "name": "West Ridge",
+      "difficulty": "black",
+      "open": false,
+      "groomed": false,
+      "trailWork": false,
+      "info": null,
+      "length": null
+     },
+     {
+      "id": 4244,
+      "name": "Whistler Bowl",
+      "difficulty": "black",
+      "open": false,
+      "groomed": false,
+      "trailWork": false,
+      "info": null,
+      "length": null
+     },
+     {
+      "id": 5693,
+      "name": "Cockalorum",
+      "difficulty": "double-black",
+      "open": true,
+      "groomed": false,
+      "trailWork": false,
+      "info": null,
+      "length": null
+     },
+     {
+      "id": 5694,
+      "name": "Monday's",
+      "difficulty": "double-black",
+      "open": true,
+      "groomed": false,
+      "trailWork": false,
+      "info": null,
+      "length": null
+     },
+     {
+      "id": 5695,
+      "name": "Stephan's Chute",
+      "difficulty": "double-black",
+      "open": true,
+      "groomed": false,
+      "trailWork": false,
+      "info": null,
+      "length": null
+     },
+     {
+      "id": 4240,
+      "name": "The Cirque",
+      "difficulty": "double-black",
+      "open": true,
+      "groomed": false,
+      "trailWork": false,
+      "info": null,
+      "length": null
+     },
+     {
+      "id": 4241,
+      "name": "The Couloir",
+      "difficulty": "double-black",
+      "open": false,
+      "groomed": false,
+      "trailWork": false,
+      "info": null,
+      "length": null
+     },
+     {
+      "id": 5696,
+      "name": "West Cirque",
+      "difficulty": "double-black",
+      "open": false,
+      "groomed": false,
+      "trailWork": false,
+      "info": null,
+      "length": null
+     }
+    ]
+   },
+   {
+    "id": 303,
+    "name": "Symphony",
+    "mountain": "Whistler",
+    "trails": [
+     {
+      "id": 4226,
+      "name": "Burnt Stew Trail Lower",
+      "difficulty": "green",
+      "open": true,
+      "groomed": true,
+      "trailWork": true,
+      "info": null,
+      "length": null
+     },
+     {
+      "id": 4227,
+      "name": "Burnt Stew Trail Upper",
+      "difficulty": "green",
+      "open": true,
+      "groomed": true,
+      "trailWork": true,
+      "info": null,
+      "length": null
+     },
+     {
+      "id": 12141,
+      "name": "Adagio Lower",
+      "difficulty": "blue",
+      "open": true,
+      "groomed": true,
+      "trailWork": true,
+      "info": null,
+      "length": null
+     },
+     {
+      "id": 12140,
+      "name": "Adagio Mid",
+      "difficulty": "blue",
+      "open": true,
+      "groomed": false,
+      "trailWork": false,
+      "info": null,
+      "length": null
+     },
+     {
+      "id": 4245,
+      "name": "Adagio Upper",
+      "difficulty": "blue",
+      "open": true,
+      "groomed": false,
+      "trailWork": false,
+      "info": null,
+      "length": null
+     },
+     {
+      "id": 5700,
+      "name": "Glissando",
+      "difficulty": "blue",
+      "open": true,
+      "groomed": true,
+      "trailWork": true,
+      "info": null,
+      "length": null
+     },
+     {
+      "id": 4246,
+      "name": "Glissando Glades",
+      "difficulty": "blue",
+      "open": true,
+      "groomed": false,
+      "trailWork": false,
+      "info": null,
+      "length": null
+     },
+     {
+      "id": 12144,
+      "name": "James Brown",
+      "difficulty": "blue",
+      "open": true,
+      "groomed": true,
+      "trailWork": true,
+      "info": null,
+      "length": null
+     },
+     {
+      "id": 12145,
+      "name": "Jeff's Ode to Joy Lower",
+      "difficulty": "blue",
+      "open": true,
+      "groomed": true,
+      "trailWork": true,
+      "info": null,
+      "length": null
+     },
+     {
+      "id": 4247,
+      "name": "Jeff's Ode to Joy Upper",
+      "difficulty": "blue",
+      "open": true,
+      "groomed": true,
+      "trailWork": true,
+      "info": null,
+      "length": null
+     },
+     {
+      "id": 5701,
+      "name": "Rhapsody Bowl",
+      "difficulty": "blue",
+      "open": true,
+      "groomed": false,
+      "trailWork": false,
+      "info": null,
+      "length": null
+     },
+     {
+      "id": 5702,
+      "name": "Staccato Glades",
+      "difficulty": "blue",
+      "open": true,
+      "groomed": false,
+      "trailWork": false,
+      "info": null,
+      "length": null
+     },
+     {
+      "id": 12142,
+      "name": "Crescendo",
+      "difficulty": "black",
+      "open": true,
+      "groomed": false,
+      "trailWork": false,
+      "info": null,
+      "length": null
+     },
+     {
+      "id": 5699,
+      "name": "Encore Ridge",
+      "difficulty": "black",
+      "open": true,
+      "groomed": false,
+      "trailWork": false,
+      "info": null,
+      "length": null
+     },
+     {
+      "id": 5704,
+      "name": "Flute Bowl",
+      "difficulty": "black",
+      "open": true,
+      "groomed": false,
+      "trailWork": false,
+      "info": null,
+      "length": null
+     },
+     {
+      "id": 5697,
+      "name": "Flute Road",
+      "difficulty": "black",
+      "open": true,
+      "groomed": false,
+      "trailWork": false,
+      "info": null,
+      "length": null
+     },
+     {
+      "id": 12143,
+      "name": "North Flute Bowl",
+      "difficulty": "black",
+      "open": true,
+      "groomed": false,
+      "trailWork": false,
+      "info": null,
+      "length": null
+     },
+     {
+      "id": 5705,
+      "name": "North Flute Bowl",
+      "difficulty": "black",
+      "open": true,
+      "groomed": false,
+      "trailWork": false,
+      "info": null,
+      "length": null
+     },
+     {
+      "id": 5719,
+      "name": "Sun Bowl",
+      "difficulty": "black",
+      "open": true,
+      "groomed": false,
+      "trailWork": false,
+      "info": null,
+      "length": null
+     },
+     {
+      "id": 12146,
+      "name": "Piccolo Face",
+      "difficulty": "double-black",
+      "open": true,
+      "groomed": false,
+      "trailWork": false,
+      "info": null,
+      "length": null
+     }
+    ]
+   }
+  ],
+  "notices": [
+   {
+    "label": "Please Note",
+    "title": "Safety",
+    "text": "Start the season smart. Remember, we’re in early season conditions; the snowpack is still being built, and marked obstacles will be present. Please slow down, stay alert, and ease back into the rhythm of the mountains. Ski and ride with a buddy, follow all posted signage, and take time to refresh your knowledge of the Alpine Responsibility Code.\n\nIt’s also a good idea to save our Ski Patrol number in your phone:\n604-935-5555. Your safety is our top priority."
+   }
+  ],
+  "scrapedAt": "2026-12-20T17:41:04.168Z",
+  "stale": false
+ },
+ "weather": {
+  "snow": {
+   "conditions": "Snow Groomed",
+   "updatedText": "Updated December 20, 2026 at 5:03 AM PST",
+   "overnight": {
+    "cm": 1,
+    "in": 0
+   },
+   "last24h": {
+    "cm": 1,
+    "in": 0
+   },
+   "last48h": {
+    "cm": 5,
+    "in": 2
+   },
+   "last7d": {
+    "cm": 50,
+    "in": 19
+   },
+   "base": {
+    "cm": 150,
+    "in": 59
+   },
+   "season": {
+    "cm": 270,
+    "in": 106
+   }
+  },
+  "forecasts": [
+   {
+    "name": "Alpine",
+    "elevationText": "Roundhouse/Rendezvous at",
+    "elevationM": 1850,
+    "provider": "RWDI",
+    "currentTempC": -11,
+    "updated": "Sunday December 20, 2026 at 04:16 PM UTC",
+    "nextUpdate": "Next update by Sunday December 20, 2026 at 11 PM UTC",
+    "daily": [
+     {
+      "date": "2026-12-20T09:16:01-07:00",
+      "highC": 0,
+      "lowC": 0,
+      "icon": "cloudy",
+      "summary": "Mainly cloudy.",
+      "wind": "Light",
+      "windKmh": 15,
+      "freezingLevelM": 400,
+      "snowDayCm": 0,
+      "snowNightCm": null
+     },
+     {
+      "date": "2026-12-21T09:16:01-07:00",
+      "highC": -11,
+      "lowC": -11,
+      "icon": "partly-cloudy-day",
+      "summary": "A mix of sun and cloud.",
+      "wind": "Light",
+      "windKmh": 15,
+      "freezingLevelM": 0,
+      "snowDayCm": 0,
+      "snowNightCm": null
+     },
+     {
+      "date": "2026-12-22T09:16:01-07:00",
+      "highC": -10,
+      "lowC": -14,
+      "icon": "partly-cloudy-day",
+      "summary": "A mix of sun and cloud.",
+      "wind": "Calm",
+      "windKmh": 10,
+      "freezingLevelM": 100,
+      "snowDayCm": 0,
+      "snowNightCm": null
+     },
+     {
+      "date": "2026-12-23T09:16:01-07:00",
+      "highC": -4,
+      "lowC": -10,
+      "icon": "snow",
+      "summary": "Snow, heavy at times.",
+      "wind": "Moderate",
+      "windKmh": 25,
+      "freezingLevelM": 1000,
+      "snowDayCm": 29,
+      "snowNightCm": null
+     },
+     {
+      "date": "2026-12-24T09:16:01-07:00",
+      "highC": -4,
+      "lowC": -7,
+      "icon": "snow",
+      "summary": "Snow, heavy at times.",
+      "wind": "Light",
+      "windKmh": 15,
+      "freezingLevelM": 1000,
+      "snowDayCm": 27,
+      "snowNightCm": null
+     },
+     {
+      "date": "2026-12-25T09:16:01-07:00",
+      "highC": -7,
+      "lowC": -8,
+      "icon": "snow",
+      "summary": "Flurries.",
+      "wind": "Calm",
+      "windKmh": 10,
+      "freezingLevelM": 900,
+      "snowDayCm": 9,
+      "snowNightCm": null
+     },
+     {
+      "date": "2026-12-26T09:16:01-07:00",
+      "highC": -1,
+      "lowC": -6,
+      "icon": "snow",
+      "summary": "Snow.",
+      "wind": "Calm",
+      "windKmh": 10,
+      "freezingLevelM": 700,
+      "snowDayCm": 20,
+      "snowNightCm": null
+     },
+     {
+      "date": "2026-12-27T09:16:01-07:00",
+      "highC": -4,
+      "lowC": -7,
+      "icon": "snow",
+      "summary": "Snow, heavy at times.",
+      "wind": "Light",
+      "windKmh": 20,
+      "freezingLevelM": 1000,
+      "snowDayCm": 28,
+      "snowNightCm": null
+     }
+    ],
+    "hourly": []
+   },
+   {
+    "name": "Village",
+    "elevationText": null,
+    "elevationM": 650,
+    "provider": "Environment Canada",
+    "currentTempC": -8,
+    "updated": null,
+    "nextUpdate": null,
+    "daily": [
+     {
+      "date": "2026-12-20T08:00:00Z",
+      "highC": -5,
+      "lowC": -11,
+      "icon": "10",
+      "summary": "Cloudy",
+      "wind": "NE",
+      "windKmh": 5.15,
+      "freezingLevelM": null,
+      "snowDayCm": null,
+      "snowNightCm": null
+     },
+     {
+      "date": "2026-12-21T08:00:00Z",
+      "highC": -5,
+      "lowC": -12,
+      "icon": "13",
+      "summary": "Mostly Cloudy",
+      "wind": "NE",
+      "windKmh": 3.47,
+      "freezingLevelM": null,
+      "snowDayCm": null,
+      "snowNightCm": null
+     },
+     {
+      "date": "2026-12-22T08:00:00Z",
+      "highC": -7,
+      "lowC": -15,
+      "icon": "11",
+      "summary": "Mostly Clear",
+      "wind": "E",
+      "windKmh": 1.96,
+      "freezingLevelM": null,
+      "snowDayCm": null,
+      "snowNightCm": null
+     },
+     {
+      "date": "2026-12-23T08:00:00Z",
+      "highC": -3,
+      "lowC": -14,
+      "icon": "1",
+      "summary": "Snow",
+      "wind": "SE",
+      "windKmh": 2.5,
+      "freezingLevelM": null,
+      "snowDayCm": null,
+      "snowNightCm": null
+     },
+     {
+      "date": "2026-12-24T08:00:00Z",
+      "highC": 1,
+      "lowC": -3,
+      "icon": "5",
+      "summary": "Rain/Snow",
+      "wind": "S",
+      "windKmh": 2.99,
+      "freezingLevelM": null,
+      "snowDayCm": null,
+      "snowNightCm": null
+     }
+    ],
+    "hourly": [
+     {
+      "time": "2026-12-20T17:00:00Z",
+      "tempC": -8,
+      "summary": "Cloudy",
+      "windDir": "NE",
+      "windSpeed": 4.87,
+      "windGust": 7.82,
+      "pop": 0
+     },
+     {
+      "time": "2026-12-20T18:00:00Z",
+      "tempC": -7,
+      "summary": "Cloudy",
+      "windDir": "NE",
+      "windSpeed": 4.81,
+      "windGust": 9.55,
+      "pop": 0
+     },
+     {
+      "time": "2026-12-20T19:00:00Z",
+      "tempC": -6,
+      "summary": "Cloudy",
+      "windDir": "NE",
+      "windSpeed": 5.43,
+      "windGust": 10.38,
+      "pop": 0
+     },
+     {
+      "time": "2026-12-20T20:00:00Z",
+      "tempC": -5,
+      "summary": "Cloudy",
+      "windDir": "NE",
+      "windSpeed": 6.14,
+      "windGust": 12.16,
+      "pop": 0
+     },
+     {
+      "time": "2026-12-20T21:00:00Z",
+      "tempC": -5,
+      "summary": "Cloudy",
+      "windDir": "NE",
+      "windSpeed": 6.67,
+      "windGust": 13.72,
+      "pop": 0
+     },
+     {
+      "time": "2026-12-20T22:00:00Z",
+      "tempC": -5,
+      "summary": "Cloudy",
+      "windDir": "NE",
+      "windSpeed": 6.65,
+      "windGust": 13.81,
+      "pop": 0
+     },
+     {
+      "time": "2026-12-20T23:00:00Z",
+      "tempC": -5,
+      "summary": "Cloudy",
+      "windDir": "NE",
+      "windSpeed": 6.5,
+      "windGust": 13.23,
+      "pop": 0
+     },
+     {
+      "time": "2026-12-21T00:00:00Z",
+      "tempC": -6,
+      "summary": "Cloudy",
+      "windDir": "NE",
+      "windSpeed": 6.5,
+      "windGust": 12.75,
+      "pop": 0
+     },
+     {
+      "time": "2026-12-21T01:00:00Z",
+      "tempC": -6,
+      "summary": "Cloudy",
+      "windDir": "NE",
+      "windSpeed": 6.71,
+      "windGust": 13.31,
+      "pop": 0.01
+     },
+     {
+      "time": "2026-12-21T02:00:00Z",
+      "tempC": -6,
+      "summary": "Cloudy",
+      "windDir": "NE",
+      "windSpeed": 7.17,
+      "windGust": 14.19,
+      "pop": 0.01
+     },
+     {
+      "time": "2026-12-21T03:00:00Z",
+      "tempC": -6,
+      "summary": "Cloudy",
+      "windDir": "NE",
+      "windSpeed": 7.34,
+      "windGust": 14.6,
+      "pop": 0.01
+     },
+     {
+      "time": "2026-12-21T04:00:00Z",
+      "tempC": -6,
+      "summary": "Cloudy",
+      "windDir": "NE",
+      "windSpeed": 7.21,
+      "windGust": 14.38,
+      "pop": 0.02
+     },
+     {
+      "time": "2026-12-21T05:00:00Z",
+      "tempC": -7,
+      "summary": "Cloudy",
+      "windDir": "NE",
+      "windSpeed": 7.17,
+      "windGust": 14.86,
+      "pop": 0.02
+     },
+     {
+      "time": "2026-12-21T06:00:00Z",
+      "tempC": -7,
+      "summary": "Cloudy",
+      "windDir": "NE",
+      "windSpeed": 6.54,
+      "windGust": 13.59,
+      "pop": 0.05
+     },
+     {
+      "time": "2026-12-21T07:00:00Z",
+      "tempC": -7,
+      "summary": "Cloudy",
+      "windDir": "NE",
+      "windSpeed": 6.18,
+      "windGust": 12.82,
+      "pop": 0.04
+     },
+     {
+      "time": "2026-12-21T08:00:00Z",
+      "tempC": -7,
+      "summary": "Cloudy",
+      "windDir": "NE",
+      "windSpeed": 5,
+      "windGust": 10.08,
+      "pop": 0.02
+     },
+     {
+      "time": "2026-12-21T09:00:00Z",
+      "tempC": -7,
+      "summary": "Cloudy",
+      "windDir": "NE",
+      "windSpeed": 4.14,
+      "windGust": 8.43,
+      "pop": 0.02
+     },
+     {
+      "time": "2026-12-21T10:00:00Z",
+      "tempC": -7,
+      "summary": "Cloudy",
+      "windDir": "NE",
+      "windSpeed": 3.28,
+      "windGust": 6.62,
+      "pop": 0.02
+     },
+     {
+      "time": "2026-12-21T11:00:00Z",
+      "tempC": -7,
+      "summary": "Cloudy",
+      "windDir": "NE",
+      "windSpeed": 3.05,
+      "windGust": 6.18,
+      "pop": 0.02
+     },
+     {
+      "time": "2026-12-21T12:00:00Z",
+      "tempC": -7,
+      "summary": "Cloudy",
+      "windDir": "ENE",
+      "windSpeed": 3.11,
+      "windGust": 5.98,
+      "pop": 0.01
+     },
+     {
+      "time": "2026-12-21T13:00:00Z",
+      "tempC": -8,
+      "summary": "Cloudy",
+      "windDir": "ENE",
+      "windSpeed": 3.04,
+      "windGust": 5.63,
+      "pop": 0.01
+     },
+     {
+      "time": "2026-12-21T14:00:00Z",
+      "tempC": -8,
+      "summary": "Cloudy",
+      "windDir": "ENE",
+      "windSpeed": 2.99,
+      "windGust": 5.47,
+      "pop": 0.01
+     },
+     {
+      "time": "2026-12-21T15:00:00Z",
+      "tempC": -8,
+      "summary": "Cloudy",
+      "windDir": "ENE",
+      "windSpeed": 3.36,
+      "windGust": 6.02,
+      "pop": 0.01
+     },
+     {
+      "time": "2026-12-21T16:00:00Z",
+      "tempC": -8,
+      "summary": "Cloudy",
+      "windDir": "ENE",
+      "windSpeed": 3.52,
+      "windGust": 6.23,
+      "pop": 0
+     }
+    ]
+   }
+  ],
+  "stations": [
+   {
+    "name": "Whistler Peak",
+    "tempC": -11,
+    "elevationM": 2180,
+    "windKmh": 0
+   },
+   {
+    "name": "Roundhouse",
+    "tempC": -11,
+    "elevationM": 1835,
+    "windKmh": 3
+   },
+   {
+    "name": "Pig Alley",
+    "tempC": -10,
+    "elevationM": 1650,
+    "windKmh": 0
+   },
+   {
+    "name": "Whistler Village",
+    "tempC": 0,
+    "elevationM": 640,
+    "windKmh": 0
+   }
+  ],
+  "synopsis": [
+   {
+    "title": "Alpine Forecast Synopsis",
+    "paragraphs": [
+     {
+      "label": "Alpine Forecast for Today",
+      "text": "Mainly cloudy. Alpine Temperature: High -7 °C. Wind east 15 km.h guting to 30 km/h. Freezing Level: 300 metres."
+     },
+     {
+      "label": "Alpine Forecast for the Week",
+      "text": "A patchy moist westerly flow is now gradually settling down as a ridge of high pressure is building across the region. Expect increased sunshine over the first part of next week as ridge winds become light and alpine temperatures cool by a few degrees. More activity is than expected again starting on Wednesday, but any snow amounts or timing are still highly uncertain and are expected to change in future forecasts."
+     }
+    ]
+   }
+  ],
+  "scrapedAt": "2026-12-20T17:41:04.168Z",
+  "stale": false
+ }
+}
