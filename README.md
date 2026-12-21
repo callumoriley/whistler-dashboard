@@ -48,7 +48,9 @@ Or `npm run scrape` and `npm run serve` separately. Any static file server point
 
 On other branches the workflow only scrapes and uploads `conditions.json` as a build artifact, which is useful for checking that scraping works from GitHub's runners.
 
-> GitHub pauses scheduled workflows in repositories with no activity for 60 days. Re-enable it from the Actions tab if the data stops updating.
+> GitHub's scheduler is best-effort: scheduled runs are often delayed, and some are skipped entirely, so updates can be less frequent than every 15 minutes. The dashboard shows a warning when the data is more than 2 hours old. You can always refresh it with **Actions → Update conditions → Run workflow**.
+>
+> GitHub also pauses scheduled workflows in repositories with no activity for 60 days. Re-enable it from the Actions tab if the data stops updating.
 
 ## Data shape
 
