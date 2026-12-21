@@ -2,8 +2,9 @@ name: Update conditions
 
 on:
   schedule:
-    # Every 15 minutes (GitHub may delay scheduled runs at busy times).
-    - cron: '*/15 * * * *'
+    # Every 15 minutes, on off-peak minutes: GitHub delays or drops scheduled
+    # runs at busy times, and :00/:15/:30/:45 are the busiest.
+    - cron: '7,22,37,52 * * * *'
   workflow_dispatch:
   push:
     branches: [main, 'claude/**']
